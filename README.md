@@ -4,6 +4,6 @@ A trainer for live no-limit hold'em cash games, by Jhon Castro: drills for readi
 
 **Try it:** https://flushroyale.github.io/poker-trainer-demo/
 
-This repository holds only the built demo. The source stays private. The demo leaves out third-party study material, and strategy is graded only through rules approved with a stated source and scope. Your progress is saved in your own browser only.
+This repository holds only the built demo. Strategy is graded only through rules approved with a stated source and scope. Your progress is saved in your own browser only.
 
 Project page: https://flushroyale.github.io/projects/
